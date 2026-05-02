@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple (clone)</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/xpressengine/XEIcon@2.3.3/xeicon.min.css">
+</head>
+<body>
+    <div id="wrap">
+        <header>
+            <nav class="header-navi">
+                <div class="header-icon">
+                    <a href="#">
+                        <svg height="44" width="14" xmlns="http://www.w3.org/2000/svg">
+                            <path d="m13.0729 17.6825a3.61 3.61 0 0 0 -1.7248 3.0365 3.5132 3.5132 0 0 0 2.1379 3.2223 8.394 8.394 0 0 1 -1.0948 2.2618c-.6816.9812-1.3943 1.9623-2.4787 1.9623s-1.3633-.63-2.613-.63c-1.2187 0-1.6525.6507-2.644.6507s-1.6834-.9089-2.4787-2.0243a9.7842 9.7842 0 0 1 -1.6628-5.2776c0-3.0984 2.014-4.7405 3.9969-4.7405 1.0535 0 1.9314.6919 2.5924.6919.63 0 1.6112-.7333 2.8092-.7333a3.7579 3.7579 0 0 1 3.1604 1.5802zm-3.7284-2.8918a3.5615 3.5615 0 0 0 .8469-2.22 1.5353 1.5353 0 0 0 -.031-.32 3.5686 3.5686 0 0 0 -2.3445 1.2084 3.4629 3.4629 0 0 0 -.8779 2.1585 1.419 1.419 0 0 0 .031.2892 1.19 1.19 0 0 0 .2169.0207 3.0935 3.0935 0 0 0 2.1586-1.1368z"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="pc-header-in"></div>
+                <div class="header-icon">
+                    <a href="#">
+                        <span>
+                            <svg height="44" viewBox="0 0 15 44" width="14" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M14.298,27.202l-3.87-3.87c0.701-0.929,1.122-2.081,1.122-3.332c0-3.06-2.489-5.55-5.55-5.55c-3.06,0-5.55,2.49-5.55,5.55 c0,3.061,2.49,5.55,5.55,5.55c1.251,0,2.403-0.421,3.332-1.122l3.87,3.87c0.151,0.151,0.35,0.228,0.548,0.228 s0.396-0.076,0.548-0.228C14.601,27.995,14.601,27.505,14.298,27.202z M1.55,20c0-2.454,1.997-4.45,4.45-4.45 c2.454,0,4.45,1.997,4.45,4.45S8.454,24.45,6,24.45C3.546,24.45,1.55,22.454,1.55,20z"></path>
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+                <div class="header-icon">
+                    <a href="#">
+                        <span>
+                            <svg height="44" viewBox="0 0 14 44" width="14" xmlns="http://www.w3.org/2000/svg">
+                                <path d="m11.3535 16.0283h-1.0205a3.4229 3.4229 0 0 0 -3.333-2.9648 3.4229 3.4229 0 0 0 -3.333 2.9648h-1.02a2.1184 2.1184 0 0 0 -2.117 2.1162v7.7155a2.1186 2.1186 0 0 0 2.1162 2.1167h8.707a2.1186 2.1186 0 0 0 2.1168-2.1167v-7.7155a2.1184 2.1184 0 0 0 -2.1165-2.1162zm-4.3535-1.8652a2.3169 2.3169 0 0 1 2.2222 1.8652h-4.4444a2.3169 2.3169 0 0 1 2.2222-1.8652zm5.37 11.6969a1.0182 1.0182 0 0 1 -1.0166 1.0171h-8.7069a1.0182 1.0182 0 0 1 -1.0165-1.0171v-7.7155a1.0178 1.0178 0 0 1 1.0166-1.0166h8.707a1.0178 1.0178 0 0 1 1.0164 1.0166z"></path>
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+                <div class="mb-header-in">
+                    <button class="back-btn">
+                        <span class="xi-angle-left-thin"></span>
+                    </button>
+                    <button class="ham-btn" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </nav>
+        </header>
+        <ul class="header-list">
+            <li><a href="#">스토어</a>
+                <div class="header-submenu">
+                    <div class="header-submenu-in">
+                        <div class="header-list-box header-list-first">
+                            <h3 class="first-h3">쇼핑하기</h3>
+                            <ul>
+                                <li><a href="#">최신 제품 쇼핑하기</a></li>
+                                <li><a href="#">Mac</a></li>
+                                <li><a href="#">iPad</a></li>
+                                <li><a href="#">iPhone</a></li>
+                                <li><a href="#">Apple Watch</a></li>
+                                <li><a href="#">Apple Vision Pro</a></li>
+                                <li><a href="#">AirPods</a></li>
+                                <li><a href="#">액세서리</a></li>
+                            </ul>
+                        </div>
+                        <div class="header-list-second">
+                            <div class="header-list-box">
+                                <h3>빠른 링크</h3>
+                                <ul>
+                                    <li><a href="#">매장 찾기</a></li>
+                                    <li><a href="#">주문 상태</a></li>
+                                    <li><a href="#">Apple Trade In</a></li>
+                                    <li><a href="#">할부 방식</a></li>
+                                    <li><a href="#">개인 맞춤 설정</a></li>
+                                    <li><a href="#">대학생 프로모션</a></li>
+                                </ul>
+                            </div>
+                            <div class="header-list-box">
+                                <h3>특별 할인 쇼핑하기</h3>
+                                <ul>
+                                    <li><a href="#">인증 리퍼비쉬 제품</a></li>
+                                    <li><a href="#">교육</a></li>
+                                    <li><a href="#">비즈니스</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="#">Mac</a>
+                <div class="header-submenu">
+                    <div class="header-submenu-in">
+                        <div class="header-list-box header-list-first">
+                            <h3 class="first-h3">Mac 살펴보기</h3>
+                            <ul>
+                                <li><a href="#">Mac 모두 살펴보기</a></li>
+                                <li><a href="#">MacBook Air</a></li>
+                                <li><a href="#">MacBook Pro</a></li>
+                                <li><a href="#">iMac</a></li>
+                                <li><a href="#">Mac mini</a></li>
+                                <li><a href="#">Mac Studio</a></li>
+                                <li><a href="#">Mac Pro</a></li>
+                                <li><a href="#">디스플레이</a></li>
+                            </ul>
+                            <ul class="header-list-small">
+                                <li><a href="#">Mac 비교하기</a></li>
+                                <li><a href="#">PC에서 Mac으로 갈아타기</a></li>
+                            </ul>
+                        </div>
+                        <div class="header-list-second">
+                            <div class="header-list-box">
+                                <h3>Mac 쇼핑하기</h3>
+                                <ul>
+                                    <li><a href="#">Mac 쇼핑하기</a></li>
+                                    <li><a href="#">Mac 액세서리</a></li>
+                                    <li><a href="#">Apple Trade In</a></li>
+                                    <li><a href="#">할부 방식</a></li>
+                                    <li><a href="#">개인 맞춤 설정</a></li>
+                                    <li><a href="#">대학생 프로모션</a></li>
+                                </ul>
+                            </div>
+                            <div class="header-list-box">
+                                <h3>그 외 Mac 관련 항목</h3>
+                                <ul>
+                                    <li><a href="#">Mac 지원</a></li>
+                                    <li><a href="#">AppleCare+</a></li>
+                                    <li><a href="#">macOS Tahoe</a></li>
+                                    <li><a href="#">Apple Intelligence</a></li>
+                                    <li><a href="#">Apple이 만든 앱</a></li>
+                                    <li><a href="#">Apple Creator Studio</a></li>
+                                    <li><a href="#">iPhone으로 탁월하게</a></li>
+                                    <li><a href="#">iCloud+</a></li>
+                                    <li><a href="#">Mac과 비즈니스</a></li>
+                                    <li><a href="#">교육</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="#">iPad</a>
+                <div class="header-submenu">
+                    <div class="header-submenu-in">
+                        <div class="header-list-box header-list-first">
+                            <h3 class="first-h3">iPad 살펴보기</h3>
+                            <ul>
+                                <li><a href="#">iPad 모두 살펴보기</a></li>
+                                <li><a href="#">iPad Pro</a></li>
+                                <li><a href="#">iPad Air</a></li>
+                                <li><a href="#">iPad</a></li>
+                                <li><a href="#">iPad mini</a></li>
+                                <li><a href="#">Apple Pencil</a></li>
+                                <li><a href="#">키보드</a></li>
+                            </ul>
+                            <ul class="header-list-small">
+                                <li><a href="#">iPad 비교하기</a></li>
+                            </ul>
+                        </div>
+                        <div class="header-list-second">
+                            <div class="header-list-box">
+                                <h3>iPad 쇼핑하기</h3>
+                                <ul>
+                                    <li><a href="#">iPad 쇼핑하기</a></li>
+                                    <li><a href="#">iPad 액세서리</a></li>
+                                    <li><a href="#">Apple Trade In</a></li>
+                                    <li><a href="#">할부 방식</a></li>
+                                    <li><a href="#">개인 맞춤 설정</a></li>
+                                    <li><a href="#">대학생 프로모션</a></li>
+                                </ul>
+                            </div>
+                            <div class="header-list-box">
+                                <h3>그 외 iPad 관련 항목</h3>
+                                <ul>
+                                    <li><a href="#">iPad 지원</a></li>
+                                    <li><a href="#">AppleCare+</a></li>
+                                    <li><a href="#">iPadOS 26</a></li>
+                                    <li><a href="#">Apple Intelligence</a></li>
+                                    <li><a href="#">Apple이 만든 앱</a></li>
+                                    <li><a href="#">Apple Creator Studio</a></li>
+                                    <li><a href="#">iCloud+</a></li>
+                                    <li><a href="#">교육</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="#">iPhone</a>
+                <div class="header-submenu">
+                    <div class="header-submenu-in">
+                        <div class="header-list-box header-list-first">
+                            <h3 class="first-h3">iPhone 살펴보기</h3>
+                            <ul>
+                                <li><a href="#">iPhone 모두 살펴보기</a></li>
+                                <li><a href="#">iPhone 17 Pro</a></li>
+                                <li><a href="#">iPhone Air</a></li>
+                                <li><a href="#">iPhone 17</a></li>
+                                <li><a href="#">iPhone 17e</a></li>
+                                <li><a href="#">iPhone 16</a></li>
+                            </ul>
+                            <ul class="header-list-small">
+                                <li><a href="#">iPhone 비교하기</a></li>
+                                <li><a href="#">안드로이드에서 갈아타기</a></li>
+                            </ul>
+                        </div>
+                        <div class="header-list-second">
+                            <div class="header-list-box">
+                                <h3>iPhone 쇼핑하기</h3>
+                                <ul>
+                                    <li><a href="#">iPhone 쇼핑하기</a></li>
+                                    <li><a href="#">iPhone 액세서리</a></li>
+                                    <li><a href="#">Apple Trade In</a></li>
+                                    <li><a href="#">할부 방식</a></li>
+                                    <li><a href="#">개인 맞춤 설정</a></li>
+                                </ul>
+                            </div>
+                            <div class="header-list-box">
+                                <h3>그 외 iPad 관련 항목</h3>
+                                <ul>
+                                    <li><a href="#">iPhone 지원</a></li>
+                                    <li><a href="#">AppleCare+</a></li>
+                                    <li><a href="#">iOS 26</a></li>
+                                    <li><a href="#">Apple Intelligence</a></li>
+                                    <li><a href="#">Apple이 만든 앱</a></li>
+                                    <li><a href="#">iPhone의 개인정보 보호</a></li>
+                                    <li><a href="#">Mac으로 탁월하게</a></li>
+                                    <li><a href="#">iCloud+</a></li>
+                                    <li><a href="#">Apple 지갑, Apple Pay</a></li>
+                                    <li><a href="#">Siri</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="#">Watch</a>
+                <div class="header-submenu">
+                    <div class="header-submenu-in">
+                        <div class="header-list-box header-list-first">
+                            <h3 class="first-h3">Watch 살펴보기</h3>
+                            <ul>
+                                <li><a href="#">Apple Watch 모두 살펴보기</a></li>
+                                <li><a href="#">Apple Watch Serise 11</a></li>
+                                <li><a href="#">Apple Watch SE 3</a></li>
+                                <li><a href="#">Apple Watch Ultra 3</a></li>
+                                <li><a href="#">Apple Watch Nike</a></li>
+                                <li><a href="#">Apple Watch Hermes</a></li>
+                            </ul>
+                            <ul class="header-list-small">
+                                <li><a href="#">Watch 비교하기</a></li>
+                                <li><a href="#">Apple Watch를 선택하는 이유</a></li>
+                            </ul>
+                        </div>
+                        <div class="header-list-second">
+                            <div class="header-list-box">
+                                <h3>Watch 쇼핑하기</h3>
+                                <ul>
+                                    <li><a href="#">Apple Watch 쇼핑하기</a></li>
+                                    <li><a href="#">Apple Watch 밴드</a></li>
+                                    <li><a href="#">Apple Watch 액세서리</a></li>
+                                    <li><a href="#">Apple Trade In</a></li>
+                                    <li><a href="#">할부 방식</a></li>
+                                    <li><a href="#">개인 맞춤 설정</a></li>
+                                </ul>
+                            </div>
+                            <div class="header-list-box">
+                                <h3>그 외 Watch 관련 항목</h3>
+                                <ul>
+                                    <li><a href="#">Apple Watch 지원</a></li>
+                                    <li><a href="#">AppleCare+</a></li>
+                                    <li><a href="#">watchOS 26</a></li>
+                                    <li><a href="#">Apple이 만든 앱</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="#">Vision</a>
+                <div class="header-submenu">
+                    <div class="header-submenu-in">
+                        <div class="header-list-box header-list-first">
+                            <h3 class="first-h3">Vision 살펴보기</h3>
+                            <ul>
+                                <li><a href="#">Apple Vision Pro 살펴보기</a></li>
+                            </ul>
+                            <ul class="header-list-small">
+                                <li><a href="#">제품 사양</a></li>
+                            </ul>
+                        </div>
+                        <div class="header-list-second">
+                            <div class="header-list-box">
+                                <h3>Vision 쇼핑하기</h3>
+                                <ul>
+                                    <li><a href="#">Apple Vision Pro 쇼핑하기</a></li>
+                                    <li><a href="#">Apple Vision Pro 액세서리</a></li>
+                                    <li><a href="#">Apple Trade In</a></li>
+                                    <li><a href="#">체험 예약하기</a></li>
+                                    <li><a href="#">할부 방식</a></li>
+                                    <li><a href="#">개인 맞춤 설정</a></li>
+                                </ul>
+                            </div>
+                            <div class="header-list-box">
+                                <h3>그 외 Vision 관련 항목</h3>
+                                <ul>
+                                    <li><a href="#">Apple Vision Pro 지원</a></li>
+                                    <li><a href="#">AppleCare+</a></li>
+                                    <li><a href="#">visionOS 26</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="#">AirPods</a>
+                <div class="header-submenu">
+                    <div class="header-submenu-in">
+                        <div class="header-list-box header-list-first">
+                            <h3 class="first-h3">AirPods 살펴보기</h3>
+                            <ul>
+                                <li><a href="#">AirPods 모두 살펴보기</a></li>
+                                <li><a href="#">AirPods 4</a></li>
+                                <li><a href="#">AirPods Pro 3</a></li>
+                                <li><a href="#">AirPods Max</a></li>
+                            </ul>
+                            <ul class="header-list-small">
+                                <li><a href="#">AirPods 비교하기</a></li>
+                            </ul>
+                        </div>
+                        <div class="header-list-second">
+                            <div class="header-list-box">
+                                <h3>AirPods 쇼핑하기</h3>
+                                <ul>
+                                    <li><a href="#">AirPods 쇼핑하기</a></li>
+                                    <li><a href="#">AirPods 액세서리</a></li>
+                                </ul>
+                            </div>
+                            <div class="header-list-box">
+                                <h3>그 외 AirPods 관련 항목</h3>
+                                <ul>
+                                    <li><a href="#">AirPods 지원</a></li>
+                                    <li><a href="#">AppleCare+</a></li>
+                                    <li><a href="#">Apple Music</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="#">TV 및 홈</a>
+                <div class="header-submenu">
+                    <div class="header-submenu-in">
+                        <div class="header-list-box header-list-first">
+                            <h3 class="first-h3">TV 및 홈 살펴보기</h3>
+                            <ul>
+                                <li><a href="#">TV 및 홈 살펴보기</a></li>
+                                <li><a href="#">Apple TV 4K</a></li>
+                            </ul>
+                        </div>
+                        <div class="header-list-second">
+                            <div class="header-list-box">
+                                <h3>TV 및 홈 쇼핑하기</h3>
+                                <ul>
+                                    <li><a href="#">Apple TV 4K 쇼핑하기</a></li>
+                                    <li><a href="#">Siri Remote 쇼핑하기</a></li>
+                                    <li><a href="#">TV 및 홈 액세서리</a></li>
+                                </ul>
+                            </div>
+                            <div class="header-list-box">
+                                <h3>그 외 TV 및 홈 관련 항목</h3>
+                                <ul>
+                                    <li><a href="#">Apple TV 지원</a></li>
+                                    <li><a href="#">Apple TV를 위한 AppleCare+</a></li>
+                                    <li><a href="#">Apple TV 앱</a></li>
+                                    <li><a href="#">Apple TV</a></li>
+                                    <li><a href="#">홈 앱</a></li>
+                                    <li><a href="#">Apple Music</a></li>
+                                    <li><a href="#">Siri</a></li>
+                                    <li><a href="#">AirPlay</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="#">엔터테인먼트</a>
+                <div class="header-submenu">
+                    <div class="header-submenu-in">
+                        <div class="header-list-box header-list-first">
+                            <h3 class="first-h3">엔터테인먼트 살펴보기</h3>
+                            <ul>
+                                <li><a href="#">앤터테인먼트 살펴보기</a></li>
+                                <li><a href="#">Apple One</a></li>
+                                <li><a href="#">Apple TV</a></li>
+                                <li><a href="#">Apple Music</a></li>
+                                <li><a href="#">Apple Arcade</a></li>
+                                <li><a href="#">Apple 팟캐스트</a></li>
+                                <li><a href="#">Apple Books</a></li>
+                                <li><a href="#">App Store</a></li>
+                            </ul>
+                        </div>
+                        <div class="header-list-second">
+                            <div class="header-list-box">
+                                <h3>지원</h3>
+                                <ul>
+                                    <li><a href="#">Apple TV 지원</a></li>
+                                    <li><a href="#">Apple Music 지원</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="#">액세서리</a>
+                <div class="header-submenu">
+                    <div class="header-submenu-in">
+                        <div class="header-list-box header-list-first">
+                            <h3 class="first-h3">액세서리 쇼핑하기</h3>
+                            <ul>
+                                <li><a href="#">액세서리 모두 쇼핑하기</a></li>
+                                <li><a href="#">Mac</a></li>
+                                <li><a href="#">iPad</a></li>
+                                <li><a href="#">iPhone</a></li>
+                                <li><a href="#">Apple Watch</a></li>
+                                <li><a href="#">Apple Vision Pro</a></li>
+                                <li><a href="#">AirPods</a></li>
+                                <li><a href="#">TV 및 홈</a></li>
+                            </ul>
+                        </div>
+                        <div class="header-list-second">
+                            <div class="header-list-box">
+                                <h3>액세서리 살펴보기</h3>
+                                <ul>
+                                    <li><a href="#">Apple 제작 정품</a></li>
+                                    <li><a href="#">Beats</a></li>
+                                    <li><a href="#">Air Tag</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="#">고객지원</a>
+                <div class="header-submenu">
+                    <div class="header-submenu-in">
+                        <div class="header-list-box header-list-first">
+                            <h3 class="first-h3">지원 상황 살펴보기</h3>
+                            <ul>
+                                <li><a href="#">iPhone</a></li>
+                                <li><a href="#">Mac</a></li>
+                                <li><a href="#">iPad</a></li>
+                                <li><a href="#">Watch</a></li>
+                                <li><a href="#">Apple Vision Pro</a></li>
+                                <li><a href="#">AirPods</a></li>
+                                <li><a href="#">Music</a></li>
+                                <li><a href="#">TV</a></li>
+                            </ul>
+                        </div>
+                        <div class="header-list-second">
+                            <div class="header-list-box">
+                                <h3>도움받기</h3>
+                                <ul>
+                                    <li><a href="#">커뮤니티</a></li>
+                                    <li><a href="#">보장 상태 확인하기</a></li>
+                                    <li><a href="#">Genius Bar</a></li>
+                                    <li><a href="#">수리</a></li>
+                                </ul>
+                            </div>
+                            <div class="header-list-box">
+                                <h3>유용한 주제</h3>
+                                <ul>
+                                    <li><a href="#">Apple Care+ 구입하기</a></li>
+                                    <li><a href="#">Apple 계정 및 암호</a></li>
+                                    <li><a href="#">청구 및 구독</a></li>
+                                    <li><a href="#">손쉬운 사용</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+        </ul>
+        <div class="menu-bg-blur"></div>
+        <div id="main">
+            <section id="bts" class="contents">
+                <article class="cont-in">
+                    <a href="#" class="cont-link" aria-hidden="true">&nbsp;</a>
+                    <div class="cont-txt">
+                        <p class="bubble-1 bubble">
+                            <svg class="bubble-svg" width="100%" height="100%" viewBox="0 0 600 376" xmlns="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/1999/xlink">
+                                <path class="path" fill="var(--hover-color)" d="M598.332,110.48c-0.024-3.949-.07-7.9-0.177-11.845a171.642,171.642,0,0,0-2.271-25.778,86.9,86.9,0,0,0-8.092-24.517,82.511,82.511,0,0,0-36.1-36.036,87.243,87.243,0,0,0-24.547-8.075A172.489,172.489,0,0,0,501.312,1.96c-3.954-.107-7.91-0.152-11.865-0.176-4.7-.029-9.393-0.027-14.089-0.027H124c-4.7,0-9.392,0-14.088.027-3.956.024-7.911,0.07-11.866,0.176A172.5,172.5,0,0,0,72.215,4.228,87.239,87.239,0,0,0,47.668,12.3a82.5,82.5,0,0,0-36.1,36.036A86.892,86.892,0,0,0,3.476,72.856,171.772,171.772,0,0,0,1.2,98.635c-0.107,3.947-.153,7.9-0.177,11.845C1,115.168,1,119.856,1,124.545V251.8c0,4.689,0,9.377.026,14.064,0.024,3.95.07,7.9,0.177,11.846A171.789,171.789,0,0,0,3.476,303.49a86.884,86.884,0,0,0,8.093,24.517,82.5,82.5,0,0,0,36.1,36.035,87.2,87.2,0,0,0,24.547,8.075,172.365,172.365,0,0,0,25.833,2.269c3.955,0.107,7.91.152,11.866,0.177,4.7,0.028,9.392.027,14.088,0.027H475.358c4.7,0,9.392,0,14.089-.027,3.955-.025,7.911-0.07,11.865-0.177a172.358,172.358,0,0,0,25.833-2.269,87.207,87.207,0,0,0,24.547-8.075,82.5,82.5,0,0,0,36.1-36.035,86.893,86.893,0,0,0,8.092-24.517,171.659,171.659,0,0,0,2.271-25.779c0.107-3.948.153-7.9,0.177-11.846,0.029-4.687.026-9.375,0.026-14.064V124.545C598.358,119.856,598.361,115.168,598.332,110.48Z"></path>
+                                <foreignObject x="0" y="0" width="100%" height="100%">
+                                    <p>대학 생활용<br>Mac 또는<br>iPad</p>
+                                </foreignObject>
+                            </svg>
+                            <span class="bubble-ipad bubble-sticker">
+                                <img src="img/bts/emoji/hero_sticker_ipadair_large.png" alt="">
+                            </span>
+                            <span class="bubble-macbook bubble-sticker">
+                                <img src="img/bts/emoji/hero_sticker_large.png" alt="">
+                            </span>
+                        </p>
+                        <p class="bubble-2 bubble">
+                            <svg class="bubble-svg" width="100%" height="100%" viewBox="0 0 614 94" xmlns="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/1999/xlink">
+                                <path class="path" fill="var(--hover-color)" d="M598.708,68.2V46.847l-0.009.007A44.66,44.66,0,0,0,554.255,2.041L45.484,1.957a44.85,44.85,0,0,0-.052,89.7L554.2,91.739a44.091,44.091,0,0,0,29.025-10.847c0.054,0.063.1,0.127,0.157,0.192,13.2,15.237,27.881,9.657,27.881,9.657C603.816,89.025,598.708,78.722,598.708,68.2Z"></path>
+                                <foreignObject x="0" y="0" width="100%" height="100%">
+                                    <p>교육 할인가로 구입하고</p>
+                                </foreignObject>
+                            </svg>
+                        </p>
+                        <p class="bubble-3 bubble">
+                            <svg class="bubble-svg" width="100%" height="100%" viewBox="0 0 628 480" xmlns="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/1999/xlink">
+                                <path class="path" fill="var(--hover-color)" d="M597.967,425.7V358.788c0.01-1.075.025-2.15,0.031-3.225,0.032-5.247.03-10.493,0.03-15.74v-201.4c0-5.247,0-10.493-.03-15.74-0.027-4.42-.078-8.838-0.2-13.257a192.469,192.469,0,0,0-2.541-28.85,97.261,97.261,0,0,0-9.052-27.439A92.311,92.311,0,0,0,545.827,12.8a97.567,97.567,0,0,0-27.458-9.037,193.015,193.015,0,0,0-28.9-2.539c-4.424-.119-8.848-0.17-13.273-0.2C470.947,1,465.694,1,460.44,1H138.588c-5.253,0-10.506,0-15.76.03-4.425.027-8.849,0.078-13.273,0.2a193.021,193.021,0,0,0-28.9,2.539A97.567,97.567,0,0,0,53.2,12.8,92.313,92.313,0,0,0,12.82,53.135,97.291,97.291,0,0,0,3.768,80.574a192.414,192.414,0,0,0-2.54,28.85c-0.119,4.419-.171,8.837-0.2,13.257C1,127.928,1,133.174,1,138.421v201.4c0,5.247,0,10.493.029,15.74,0.027,4.42.078,8.838,0.2,13.257a192.405,192.405,0,0,0,2.54,28.85,97.291,97.291,0,0,0,9.052,27.439A92.307,92.307,0,0,0,53.2,465.439a97.573,97.573,0,0,0,27.458,9.037,192.94,192.94,0,0,0,28.9,2.539c4.424,0.119,8.848.17,13.273,0.2,5.254,0.031,10.507.029,15.76,0.029H460.44c5.254,0,10.507,0,15.76-.029,4.425-.028,8.849-0.079,13.273-0.2a192.934,192.934,0,0,0,28.9-2.539,97.573,97.573,0,0,0,27.458-9.037A92.356,92.356,0,0,0,563.751,453.5c0.111,0.132.212,0.271,0.326,0.4,29.183,33.379,61.661,21.155,61.661,21.155C609.264,471.3,597.967,448.731,597.967,425.7Z"></path>
+                                <foreignObject x="0" y="0" width="100%" height="100%">
+                                    <p>AirPods 또는<br>적용 대상<br>액세서리<br>선택하기*</p>
+                                </foreignObject>
+                            </svg>
+                            <span class="bubble-emoji">
+                                <img src="img/bts/emoji/hero_sticker_genmoji_large.png" alt="">
+                            </span>
+                        </p>
+                        <div class="cont-btn-box">
+                            <a href="#" class="cont-btn cont-btn-line-blue ">쇼핑하기</a>
+                        </div>
+                    </div>
+                </article>
+            </section>
+            <section id="family" class="contents">
+                <article class="cont-in">
+                    <a href="#" class="cont-link" aria-hidden="true">&nbsp;</a>
+                    <div class="cont-txt">
+                        <h2>iPhone</h2>
+                        <p>최신 세대 iPhone을 만나보세요.</p>
+                        <div class="cont-btn-box">
+                            <a href="#" class="cont-btn cont-btn-fill-blue">더 알아보기</a>
+                            <a href="#" class="cont-btn cont-btn-line-blue">iPhone 쇼핑하기</a>
+                        </div>
+                    </div>
+                </article>
+            </section>
+            <section id="ipad-air" class="contents">
+                <article class="cont-in">
+                    <a href="#" class="cont-link" aria-hidden="true">&nbsp;</a>
+                    <div class="cont-txt">
+                        <h2><img src="img/ipad/ipad_air_logo.png" alt=""></h2>
+                        <p>이제 막강한 성능의 M3 칩 탑재.</p>
+                        <div class="cont-btn-box">
+                            <a href="#" class="cont-btn cont-btn-fill-blue">더 알아보기</a>
+                            <a href="#" class="cont-btn cont-btn-line-blue">사전 주문하기</a>
+                        </div>
+                    </div>
+                </article>
+            </section>
+            <section id="promos">
+                <article  id="macbook" class="promos-cont">
+                    <a href="#" class="cont-link" aria-hidden="true">&nbsp;</a>
+                    <div class="cont-txt">
+                        <h2>MacBook Pro 14</h2>
+                        <p>막강한 성능의 M5 칩 탑재.</p>
+                        <div class="cont-btn-box">
+                            <a href="#" class="cont-btn cont-btn-fill-blue">더 알아보기</a>
+                            <a href="#" class="cont-btn cont-btn-line-blue">구입하기</a>
+                        </div>
+                    </div>
+                </article>
+                <article id="watch" class="promos-cont">
+                    <a href="#" class="cont-link" aria-hidden="true">&nbsp;</a>
+                    <div class="cont-txt">
+                        <h2><span class="xi-apple"></span>WATCH <span class="light">SERIES 11</span></h2>
+                        <p>당신의 건강을 살피는 궁극의 방법.</p>
+                        <div class="cont-btn-box">
+                            <a href="#" class="cont-btn cont-btn-fill-blue">더 알아보기</a>
+                            <a href="#" class="cont-btn cont-btn-line-blue">구입하기</a>
+                        </div>
+                    </div>
+                </article>
+                <article id="watch-band" class="promos-cont">
+                    <a href="#" class="cont-link" aria-hidden="true">&nbsp;</a>
+                    <div class="cont-txt">
+                        <h2><span class="xi-apple"></span>WATCH</h2>
+                        <p>새로운 Black Unity 밴드.<br>연결의 힘에서 영감을 받다.</p>
+                        <div class="cont-btn-box">
+                            <a href="#" class="cont-btn cont-btn-fill-wh">쇼핑하기</a>
+                        </div>
+                    </div>
+                </article>
+                <article id="ipad-pro" class="promos-cont">
+                    <a href="#" class="cont-link" aria-hidden="true">&nbsp;</a>
+                    <div class="cont-txt">
+                        <h2>iPad Pro</h2>
+                        <p>첨단 AI 성능 및 판도를 바꾸는 역량.</p>
+                        <div class="cont-btn-box">
+                            <a href="#" class="cont-btn cont-btn-fill-blue">더 알아보기</a>
+                            <a href="#" class="cont-btn cont-btn-line-blue">구입하기</a>
+                        </div>
+                    </div>
+                </article>
+                <article id="airpods" class="promos-cont">
+                    <a href="#" class="cont-link" aria-hidden="true">&nbsp;</a>
+                    <div class="cont-txt">
+                        <h2>AirPods Pro 3</h2>
+                        <p>세계 최고의 인이어<br>액티브 노이즈 캔슬링.</p>
+                        <div class="cont-btn-box">
+                            <a href="#" class="cont-btn cont-btn-fill-blue">더 알아보기</a>
+                            <a href="#" class="cont-btn cont-btn-line-blue">구입하기</a>
+                        </div>
+                    </div>
+                </article>
+                <article id="iPhone" class="promos-cont">
+                    <a href="#" class="cont-link" aria-hidden="true">&nbsp;</a>
+                    <div class="cont-txt">
+                        <h2><span class="xi-apple"></span>Trade In</h2>
+                        <p>iPhone 13 이상의 모델을 보상판매하면<br>₩240,000-₩1,030,000<br>상당의 크레딧이.</p>
+                        <div class="cont-btn-box">
+                            <a href="#" class="cont-btn cont-btn-fill-blue">견적 확인하기</a>
+                        </div>
+                    </div>
+                </article>
+        </section>
+        <section id="appleTV">
+            <article class="appleTV-cont">
+                    <ul class="appleTV-slide">
+                        <li class="appleTV-slide-cont appleTV-slide-cont-1">
+                            <a href="#" class="appleTV-link"></a>
+                            <div class="TV-logo">
+                                <img src="img/apple_tv/imgslide_1/imgslide_1_logo.png" alt="">
+                            </div>
+                            <div class="appleTV-txt">
+                                <a href="#" class="appleTV-btn">지금 시청하기</a>
+                                <div class="TV-txt-box">
+                                    <span class="cate">스릴러</span> <span class="TV-dots">•</span>
+                                    <p> 두 요원 사이에 놓인 세상에서 가장 위험한 비밀.</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="appleTV-slide-cont appleTV-slide-cont-2">
+                            <a href="#" class="appleTV-link"></a>
+                            <div class="TV-logo">
+                                <img src="img/apple_tv/imgslide_2/imgslide_2_logo.png" alt="">
+                            </div>
+                            <div class="appleTV-txt">
+                                <a href="#" class="appleTV-btn">지금 시청하기</a>
+                                <div class="TV-txt-box">
+                                    <span class="cate">코미디</span> <span class="TV-dots">•</span>
+                                    <p> 그가 돌아온다.</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="appleTV-slide-cont appleTV-slide-cont-3">
+                            <a href="#" class="appleTV-link"></a>
+                            <div class="TV-logo">
+                                <img src="img/apple_tv/imgslide_3/imgslide_3_logo.png" alt="">
+                            </div>
+                            <div class="appleTV-txt">
+                                <a href="#" class="appleTV-btn">지금 시청하기</a>
+                                <div class="TV-txt-box">
+                                    <span class="cate">드라마</span> <span class="TV-dots">•</span>
+                                    <p> 우리 안에는 운명을 스스로 바꿀 용기가 있다.</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="appleTV-slide-cont appleTV-slide-cont-4">
+                            <a href="#" class="appleTV-link"></a>
+                            <div class="TV-logo">
+                                <img src="img/apple_tv/imgslide_4/imgslide_4_logo.png" alt="">
+                            </div>
+                            <div class="appleTV-txt">
+                                <a href="#" class="appleTV-btn">지금 시청하기</a>
+                                <div class="TV-txt-box">
+                                    <span class="cate">스릴러</span> <span class="TV-dots">•</span>
+                                    <p> 일보다 중요한 것은 없다.</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="appleTV-slide-cont appleTV-slide-cont-5">
+                            <a href="#" class="appleTV-link"></a>
+                            <div class="TV-logo">
+                                <img src="img/apple_tv/imgslide_5/imgslide_5_logo.png" alt="">
+                            </div>
+                            <div class="appleTV-txt">
+                                <a href="#" class="appleTV-btn">지금 시청하기</a>
+                                <div class="TV-txt-box">
+                                    <span class="cate">액션</span> <span class="TV-dots">•</span>
+                                    <p> Only i theaters June 27.</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="appleTV-slide-cont appleTV-slide-cont-6">
+                            <a href="#" class="appleTV-link"></a>
+                            <div class="TV-logo">
+                                <img src="img/apple_tv/imgslide_6/imgslide_6_logo.png" alt="">
+                            </div>
+                            <div class="appleTV-txt">
+                                <a href="#" class="appleTV-btn">지금 시청하기</a>
+                                <div class="TV-txt-box">
+                                    <span class="cate">다큐멘터리</span> <span class="TV-dots">•</span>
+                                    <p> MLB 최고의 라이벌전이 펼쳐지는 월드시리즈의 짜릿한 현장을 들여다본다.</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="appleTV-slide-cont appleTV-slide-cont-7">
+                            <a href="#" class="appleTV-link"></a>
+                            <div class="TV-logo">
+                                <img src="img/apple_tv/imgslide_7/imgslide_7_logo.png" alt="">
+                            </div>
+                            <div class="appleTV-txt">
+                                <a href="#" class="appleTV-btn">지금 시청하기</a>
+                                <div class="TV-txt-box">
+                                    <span class="cate">SF</span> <span class="TV-dots">•</span>
+                                    <p> 살아남으려면, 목숨 걸고 지켜야 한다.</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="appleTV-slide-cont appleTV-slide-cont-8">
+                            <a href="#" class="appleTV-link"></a>
+                            <div class="TV-logo">
+                                <img src="img/apple_tv/imgslide_8/imgslide_8_logo.png" alt="">
+                            </div>
+                            <div class="appleTV-txt">
+                                <a href="#" class="appleTV-btn">지금 시청하기</a>
+                                <div class="TV-txt-box">
+                                    <span class="cate">드라마</span> <span class="TV-dots">•</span>
+                                    <p> 스티븐 스필버그, 톰 행크스, 게리 고츠만 제작</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="appleTV-slide-cont appleTV-slide-cont-9">
+                            <a href="#" class="appleTV-link"></a>
+                            <div class="TV-logo">
+                                <img src="img/apple_tv/imgslide_9/imgslide_9_logo.png" alt="">
+                            </div>
+                            <div class="appleTV-txt">
+                                <a href="#" class="appleTV-btn">지금 시청하기</a>
+                                <div class="TV-txt-box">
+                                    <span class="cate">어드벤처</span> <span class="TV-dots">•</span>
+                                    <p> 금요일 새로운 시즌 공개</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </article>
+                <article class="appleTV-indicator">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </article>
+                <article class="appleTV-indicator-btn">
+                    <button class="xi-pause"></button>
+                </article>
+            </section>
+        </div>
+        <footer>
+            <div class="footer-in">
+                <article class="footer-in-top">
+                    * 적격 구매자는 2026년 1월 6일부터 3월 11일까지 적격 구매 위치에서 적격 제품과 선택한 프로모션 제품을 함께 구매 시 프로모션 할인을 받을 수 있습니다. 적격 구매자당 적격 제품별로 하나의 프로모션 제품만 선택 가능합니다. 이 혜택은 프로모션 기간 중 재고가 있는 동안에만 유효하며, Apple은 사전 공지 없이 프로모션 기간을 변경할 수 있습니다. 추가 제한이 적용될 수 있습니다. 이 혜택에 적용되는 전체 이용 약관은 apple.com/kr/shop/back-to-school/terms-conditions에서 확인하시기 바랍니다. <br><br>
+1. 보상 판매 금액은 양호한 상태의 iPhone 16 Pro Max 1TB 모델을 대상으로 산정한 금액입니다. 보상 판매 서비스는 Apple의 보상 판매 파트너사를 통해 제공됩니다. Apple 및 Apple의 계열사는 고객과 파트너 간 계약의 당사자가 아닙니다. 보상 판매 견적액은 예상 금액일 뿐이며, 실제 보상 판매 금액이 예상 금액보다 낮을 수도 있습니다. 보상 판매 금액은 보상 판매 대상이 되는 제품의 상태, 연도, 모델, 그리고 보상 판매 대상이 되는 제품이 최초 판매된 국가/지역에 따라 달라집니다. 일부 기기는 보상 판매 대상이 아닙니다. 기기를 보상 판매하기 위해서는 민법상 성년이어야 합니다. 보상 판매 금액은 적용 가능한 새 기기 구입 시 적용하거나 Apple Store Gift Card로 받을 수 있습니다. 새 Apple 기기 구매 시, 현재 소유한 기기의 가치만큼 할인을 받을 수도 있습니다. 최종 확정 금액은 보상 판매 대상 기기를 수령한 후, 예상 금액 산정 시 제시한 기기의 설명과 일치하는지 비교 검수 후 정해집니다. 부가세는 새로 구입한 기기의 총액을 바탕으로 부과됩니다. 일부 매장에서는 보상 판매를 제공하지 않으며, 매장 내 보상 판매와 온라인 보상 판매 프로그램 간 내용에 차이가 있을 수 있습니다. 일부 매장은 추가 요구 사항이 있을 수 있습니다. Apple의 보상 판매 파트너는 보상 판매 거래를 거부, 취소하거나 보상 판매 수량을 제한할 권리를 보유합니다. 적용 대상 기기의 보상 판매 및 재활용에 대한 자세한 내용은 Apple의 보상 판매 파트너사에서 확인할 수 있습니다. 규제 및 제한이 적용될 수 있습니다. <br><br>
+Apple TV 이용을 위해서는 구독이 필요합니다. <br><br>
+기능은 변경될 수 있습니다. 일부 기능, 애플리케이션 및 서비스를 이용할 수 없는 국가나 언어도 있습니다.
+                </article>
+                <hr>
+                <article class="footer-in-mid">
+                    <div class="ft-menu">
+                        <div class="ft-menu-box">
+                            <div class="ft-menu-list">
+                                <h3>쇼핑 및 알아보기<span class="xi-angle-down-min"></span></h3>
+                                <ul>
+                                    <li><a href="#">스토어</a></li>
+                                    <li><a href="#">Mac</a></li>
+                                    <li><a href="#">ipad</a></li>
+                                    <li><a href="#">iPhone</a></li>
+                                    <li><a href="#">Watch</a></li>
+                                    <li><a href="#">Vision</a></li>
+                                    <li><a href="#">AirPods</a></li>
+                                    <li><a href="#">TV 및 홈</a></li>
+                                    <li><a href="#">AirTag</a></li>
+                                    <li><a href="#">액세서리</a></li>
+                                </ul>
+                            </div>
+                            <div class="ft-menu-list">
+                                <h3>Apple 지갑<span class="xi-angle-down-min"></span></h3>
+                                <ul>
+                                    <li><a href="#">지갑</a></li>
+                                    <li><a href="#">Apple Pay</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="ft-menu-box">
+                            <div class="ft-menu-list">
+                                <h3>계정<span class="xi-angle-down-min"></span></h3>
+                                <ul>
+                                    <li><a href="#">Apple 계정 관리</a></li>
+                                    <li><a href="#">Apple Store 계정</a></li>
+                                    <li><a href="#">iCloud.com</a></li>
+                                </ul>
+                            </div>
+                            <div class="ft-menu-list">
+                                <h3>엔터테인먼트<span class="xi-angle-down-min"></span></h3>
+                                <ul>
+                                    <li><a href="#">Apple One</a></li>
+                                    <li><a href="#">Apple TV</a></li>
+                                    <li><a href="#">Apple Music</a></li>
+                                    <li><a href="#">Apple Arcade</a></li>
+                                    <li><a href="#">Apple 팟캐스트</a></li>
+                                    <li><a href="#">Apple Bools</a></li>
+                                    <li><a href="#">App Store</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="ft-menu-box">
+                            <div class="ft-menu-list">
+                                <h3>Apple Store<span class="xi-angle-down-min"></span></h3>
+                                <ul>
+                                    <li><a href="#">매장 찾기</a></li>
+                                    <li><a href="#">Genius Bar</a></li>
+                                    <li><a href="#">Today at Apple</a></li>
+                                    <li><a href="#">그룹 예약</a></li>
+                                    <li><a href="#">Apple 캠프</a></li>
+                                    <li><a href="#">Apple store 앱</a></li>
+                                    <li><a href="#">인증 리버피쉬 제품</a></li>
+                                    <li><a href="#">Apple Trade In</a></li>
+                                    <li><a href="#">할부 방식</a></li>
+                                    <li><a href="#">주문 상태</a></li>
+                                    <li><a href="#">쇼핑 도움말</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="ft-menu-box">
+                            <div class="ft-menu-list">
+                                <h3>비즈니스<span class="xi-angle-down-min"></span></h3>
+                                <ul>
+                                    <li><a href="#">Apple과 비즈니스</a></li>
+                                    <li><a href="#">비즈니스를 위한 제품 쇼핑하기</a></li>
+                                </ul>
+                            </div>
+                            <div class="ft-menu-list">
+                                <h3>교육<span class="xi-angle-down-min"></span></h3>
+                                <ul>
+                                    <li><a href="#">Apple과 교육</a></li>
+                                    <li><a href="#">초중고용 제품 쇼핑하기</a></li>
+                                    <li><a href="#">대학 생활을 위한 제품 쇼핑하기</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="ft-menu-box">
+                            <div class="ft-menu-list">
+                                <h3>Apple의 가치관<span class="xi-angle-down-min"></span></h3>
+                                <ul>
+                                    <li><a href="#">손쉬운 사용</a></li>
+                                    <li><a href="#">교육</a></li>
+                                    <li><a href="#">환경</a></li>
+                                    <li><a href="#">개인정보 보호</a></li>
+                                    <li><a href="#">공급망 혁신</a></li>
+                                </ul>
+                            </div>
+                            <div class="ft-menu-list">
+                                <h3>Apple 정보<span class="xi-angle-down-min"></span></h3>
+                                <ul>
+                                    <li><a href="#">Newsroom</a></li>
+                                    <li><a href="#">Apple 리더십</a></li>
+                                    <li><a href="#">제품 안내</a></li>
+                                    <li><a href="#">윤리 및 규정 준수</a></li>
+                                    <li><a href="#">이벤트</a></li>
+                                    <li><a href="#">일자리 창출</a></li>
+                                    <li><a href="#">Apple 연락처</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ft-shopping">
+                        <p>다양한 쇼핑방법 <a href="#">Apple Store를 방문</a>하거나, <a href="#">리셀러</a>를 찾아보거나, <a href="#">080-330-8877</a>번으로 전화하세요.</p>
+                    </div>
+                </article>
+                <hr>
+                <article class="footer-in-bottom">
+                    <div class="ft-copy">
+                        <div class="ft-copy-in">
+                            <p>Copyright © 2026 Apple Inc. 모든 권리 보유.</p>
+                            <ul>
+                                <li><a href="#">개인정보 처리방침</a></li>
+                                <li><a href="#">웹사이트 이용 약관</a></li>
+                                <li><a href="#">판매 및 환불</a></li>
+                                <li><a href="#">법적 고지</a></li>
+                                <li><a href="#">사이트 맵</a></li>
+                            </ul>
+                        </div>
+                        <a href="#" class="kor">대한민국</a>
+                    </div>
+                    <div class="ft-info">
+                        <div class="ft-info-in">
+                            <p>애플코리아 유한회사</p>
+                            <p>대표이사: Mark Lee(마크리)</p>
+                            <p>주소: 서울특별시 강남구 영동대로 517</p>
+                            <p>전화: 080-333-4000</p>
+                            <p><a href="#">https://support.apple.com/ko-kr</a></p>
+                            <p>사업자등록번호: 120-81-84429</p>
+                        </div>
+                        <div class="ft-info-in">
+                            <p>통신판매업신고번호: 제2011-서울강남-00810호</p>
+                            <p>호스팅 서비스 제공: Apple Inc.</p>
+                            <p><a href="#">사업자 정보</a></p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </footer>
+    </div>
+</body>
+<script src="js.js"></script>
+</html>
+
+
+
